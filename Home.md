@@ -1,3 +1,7 @@
+<h1 align="center">
+  <img src="https://raw.githubusercontent.com/davidefavia/nope/master/nope/lib/assets/img/nope.png" alt="nope!" title="nope!" />
+</h1>
+
 **nope!** (aka **n!**) is a content management system written in PHP suitable for small projects. It uses SQLite as storage engine to be easily portable to different environments.
 
 Its _out-of-the-box_ features include:
