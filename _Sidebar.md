@@ -1,3 +1,5 @@
-* [Home](Home)
-* [Requirements](Requirements)
-* [Installation](Installation)
+[Home](Home)
+
+[Requirements](Requirements)
+
+[Installation](Installation)
