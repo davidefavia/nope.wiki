@@ -1,7 +1,7 @@
 Download or clone this repository:
 
 ```
-$ git clone https://github.com/davidefavia/nope.git
+$ git clone https://github.com/davidefavia/nope.git test && cd test
 ```
 
 Use [composer][composer] to manage PHP dependencies.
