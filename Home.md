@@ -11,4 +11,4 @@ Its _out-of-the-box_ features include:
 - creation and editing of pages, media upload, galleries and menus,
 - default theme.
 
-n! is thought to be easily extensible via PHP files.
+**n!** is thought to be easily extensible via PHP files.
