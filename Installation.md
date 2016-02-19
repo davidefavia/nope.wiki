@@ -1,5 +1,3 @@
-## Install
-
 Download or clone this repository:
 
 ```
